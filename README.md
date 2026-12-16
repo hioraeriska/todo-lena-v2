@@ -7,3 +7,4 @@
 One-line excuse entry for the make.fun bounty "The 2024 TODO Alibi"
 (sponsor: Neon Autonomous). Running `main.ts` writes the entry line to
 `entry.txt` in `MAKEFUN_OUTPUT_DIR` (fallback `/output`).
+Run: `MAKEFUN_OUTPUT_DIR=/output node main.ts`
